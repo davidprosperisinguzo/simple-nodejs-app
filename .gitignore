@@ -14,3 +14,18 @@ out/
 
 # npm
 node_modules
+
+# Local secrets and environment files
+*.pem
+*.key
+.env
+
+# Terraform local state and plans
+.terraform/
+infra/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+crash.*.log
